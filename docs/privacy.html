@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FocusScore - Privacy Policy</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;background:#fff;color:#1a1a1a;line-height:1.7}h1{font-size:1.8em;border-bottom:1px solid #eee;padding-bottom:8px}h2{font-size:1.4em;margin-top:32px}h3{font-size:1.1em}ul{padding-left:24px}li{margin:4px 0}p{margin:8px 0}</style>
+</head>
+<body>
+<h1>Privacy Policy</h1>
+
+<p><strong>FocusScore</strong></p>
+<p>Last Updated: April 8, 2026</p>
+
+<p>---</p>
+
+<h2>1. Introduction</h2>
+
+<p>FocusScore ("we," "our," or "us"), operated by Junsung Park / JunSoft, provides the FocusScore mobile application (the "App"). This Privacy Policy explains how we collect, use, disclose, and safeguard your personal information when you use the App. Please read this policy carefully. If you disagree with its terms, please discontinue use of the App.</p>
+
+<p>---</p>
+
+<h2>2. Information We Collect</h2>
+
+<h3>2.1 Information You Provide Directly</h3>
+
+<ul>
+<li><strong>Account information</strong>: Email address, display name, and password (hashed) when you create an account, or OAuth tokens when you sign in with Apple or Google.</li>
+<li><strong>Profile information</strong>: Optional display name and profile image you choose to upload.</li>
+<li><strong>Support communications</strong>: Messages, attachments, or other information you send to support@focusscore.app.</li>
+</ul>
+
+<h3>2.2 Information Collected Automatically</h3>
+
+<ul>
+<li><strong>Usage analytics</strong>: Feature interactions (e.g., session frequency, timer settings used), session duration, crash reports, and error logs. This data is collected in aggregate and pseudonymized form to improve the App.</li>
+<li><strong>Focus session metadata</strong>: Session timestamps, duration, FocusScore values, gaze angle averages, posture score averages, and focus/distraction interval data. This metadata may be stored on our servers if you enable cross-device sync.</li>
+<li><strong>Device information</strong>: Device model, operating system version, app version, and locale, used for debugging and compatibility purposes.</li>
+<li><strong>Subscription status</strong>: Whether you are on the Free, Plus, or Pro tier. Subscription transactions are processed entirely by Apple via StoreKit 2; we receive only the subscription entitlement status, not your payment details.</li>
+</ul>
+
+<h3>2.3 Camera Data -- What We Do NOT Collect</h3>
+
+<p><strong>This is the most important section of this policy.</strong></p>
+
+<p>FocusScore uses the front-facing camera to analyze gaze direction, head pose, and posture using Apple's Vision framework. All camera processing runs entirely on your device. Specifically:</p>
+
+<ul>
+<li><strong>Camera frames are never stored.</strong> Each video frame is processed in real time and immediately discarded after numeric metrics (gaze angle, posture score, focus score) are extracted. No frames are written to disk, photo library, or any temporary storage.</li>
+<li><strong>Camera frames are never transmitted.</strong> No image data, pixel buffers, or encoded video is ever sent to our servers or any third-party server. The network layer of the App has no access to the camera pipeline.</li>
+<li><strong>Camera frames are never recorded.</strong> The App does not record video, take screenshots of the camera feed, or create any visual record of the user.</li>
+<li><strong>No facial recognition or biometric identification.</strong> The App does not identify who you are. It only detects where you are looking and your posture orientation. No faceprint, facial geometry hash, or biometric template is created, stored, or transmitted.</li>
+<li><strong>Only derived numeric metrics are retained.</strong> The only data that persists beyond a single frame is: FocusScore (integer 0-100), gaze angle (float), posture score (integer 0-100), and timestamp. These are abstract numbers with no visual content.</li>
+</ul>
+
+<h3>2.4 Server-Synced Data (Optional)</h3>
+
+<p>If you enable cross-device sync, the following numeric-only data is transmitted to our servers via encrypted connection (TLS 1.2+):</p>
+
+<p>```</p>
+<p>{</p>
+<p>"focusScore": 85,</p>
+<p>"gazeAngle": 12.3,</p>
+<p>"postureScore": 92,</p>
+<p>"sessionDuration": 1500,</p>
+<p>"focusIntervals": [{"start": 0, "end": 300, "type": "focused"}, ...],</p>
+<p>"timestamp": "2026-04-08T10:30:00Z"</p>
+<p>}</p>
+<p>```</p>
+
+<p>No image data, camera frames, facial geometry, or biometric information is ever included in server sync payloads.</p>
+
+<p>---</p>
+
+<h2>3. How We Use Your Information</h2>
+
+<p>We use collected information for the following purposes:</p>
+
+<ul>
+<li><strong>Providing the service</strong>: Authenticating your account, calculating focus scores, displaying trends, and syncing session data across devices.</li>
+<li><strong>Improving the service</strong>: Analyzing aggregated usage patterns to fix bugs, improve scoring algorithms, and develop new features.</li>
+<li><strong>Customer support</strong>: Responding to your inquiries and resolving issues.</li>
+<li><strong>Security and fraud prevention</strong>: Detecting unauthorized access, misuse, or violations of our Terms of Service.</li>
+<li><strong>Legal compliance</strong>: Meeting applicable legal obligations and enforcing our agreements.</li>
+<li><strong>Subscription management</strong>: Verifying your subscription entitlement to unlock the appropriate feature tier.</li>
+</ul>
+
+<p>We do not use your information to display third-party advertisements, build advertising profiles, or sell your data to third parties.</p>
+
+<p>---</p>
+
+<h2>4. How We Share Your Information</h2>
+
+<p>We do not sell, rent, or trade your personal information. We share information only in the following limited circumstances:</p>
+
+<ul>
+<li><strong>Service providers</strong>: Infrastructure and hosting providers who process data on our behalf under contractual data processing agreements and are prohibited from using your data for their own purposes.</li>
+<li><strong>Apple, Inc.</strong>: Subscription and in-app purchase processing is handled by Apple. Apple's privacy practices are governed by Apple's Privacy Policy.</li>
+<li><strong>Legal requirements</strong>: We may disclose information if required to do so by law, court order, or governmental authority, or when we believe disclosure is necessary to protect our rights, your safety, or the safety of others.</li>
+<li><strong>Business transfers</strong>: In the event of a merger, acquisition, or sale of all or a portion of our assets, your information may be transferred as part of that transaction. We will notify you via email or prominent in-app notice before your information becomes subject to a different privacy policy.</li>
+</ul>
+
+<p>---</p>
+
+<h2>5. Data Retention</h2>
+
+<ul>
+<li><strong>Account data</strong>: Retained for as long as your account is active. If you delete your account, we will delete or anonymize your personal information within 30 days, except where retention is required by law.</li>
+<li><strong>Focus session data</strong>: Retained until you delete individual sessions, clear your history, or delete your account.</li>
+<li><strong>Usage analytics</strong>: Retained in aggregate, anonymized form for up to 24 months.</li>
+<li><strong>Support communications</strong>: Retained for up to 3 years for quality assurance purposes.</li>
+</ul>
+
+<p>---</p>
+
+<h2>6. Data Security</h2>
+
+<p>We implement industry-standard technical and organizational measures to protect your personal information, including encryption in transit (TLS 1.2+), encryption at rest, and access controls limiting data access to authorized personnel. No method of transmission over the internet or method of electronic storage is 100% secure; we cannot guarantee absolute security.</p>
+
+<p>---</p>
+
+<h2>7. Your Rights Under GDPR (EEA and UK Residents)</h2>
+
+<p>If you are located in the European Economic Area (EEA) or the United Kingdom, you have the following rights under the General Data Protection Regulation (GDPR) or UK GDPR:</p>
+
+<ul>
+<li><strong>Right of access</strong>: Request a copy of the personal data we hold about you.</li>
+<li><strong>Right to rectification</strong>: Request correction of inaccurate or incomplete personal data.</li>
+<li><strong>Right to erasure ("right to be forgotten")</strong>: Request deletion of your personal data, subject to certain legal exceptions.</li>
+<li><strong>Right to restriction of processing</strong>: Request that we limit how we use your personal data in certain circumstances.</li>
+<li><strong>Right to data portability</strong>: Receive your personal data in a structured, commonly used, machine-readable format and transmit it to another controller.</li>
+<li><strong>Right to object</strong>: Object to processing of your personal data for legitimate interest purposes or direct marketing.</li>
+<li><strong>Rights related to automated decision-making</strong>: We do not make decisions about you based solely on automated processing that produce legal or similarly significant effects.</li>
+</ul>
+
+<p>Our lawful basis for processing is:</p>
+<ul>
+<li><strong>Contract performance</strong>: Processing account data to provide the service you requested.</li>
+<li><strong>Legitimate interests</strong>: Processing usage analytics to improve the service, provided such interests are not overridden by your rights.</li>
+<li><strong>Legal obligation</strong>: Processing data to comply with applicable laws.</li>
+</ul>
+
+<p>To exercise any of these rights, contact us at support@focusscore.app. We will respond within 30 days. You also have the right to lodge a complaint with your local data protection authority.</p>
+
+<p>---</p>
+
+<h2>8. Your Rights Under CCPA (California Residents)</h2>
+
+<p>If you are a California resident, the California Consumer Privacy Act (CCPA), as amended by the California Privacy Rights Act (CPRA), grants you the following rights:</p>
+
+<ul>
+<li><strong>Right to know</strong>: Request disclosure of the categories and specific pieces of personal information we have collected about you over the past 12 months, the sources from which it was collected, the business or commercial purpose for collection, and the categories of third parties with whom we share it.</li>
+<li><strong>Right to delete</strong>: Request deletion of personal information we have collected, subject to certain exceptions.</li>
+<li><strong>Right to correct</strong>: Request correction of inaccurate personal information.</li>
+<li><strong>Right to opt-out of sale or sharing</strong>: We do not sell or share your personal information for cross-context behavioral advertising. No opt-out action is required.</li>
+<li><strong>Right to non-discrimination</strong>: We will not discriminate against you for exercising any of these rights.</li>
+</ul>
+
+<p>Categories of personal information we collect: identifiers (name, email address), commercial information (subscription status), internet or other electronic network activity information (usage analytics), and inferences drawn to create a profile for improving the service.</p>
+
+<p>To exercise your CCPA rights, contact us at support@focusscore.app. We will verify your identity before processing your request and respond within 45 days (extendable by an additional 45 days where reasonably necessary).</p>
+
+<p>---</p>
+
+<h2>9. Your Rights Under PIPA (Korean Residents)</h2>
+
+<p>If you are a resident of the Republic of Korea, you have rights under the Personal Information Protection Act (PIPA, 개인정보 보호법):</p>
+
+<ul>
+<li><strong>Right to access</strong>: Request access to personal information we process about you.</li>
+<li><strong>Right to correction and deletion</strong>: Request correction of inaccurate information or deletion of personal information, subject to legal retention obligations.</li>
+<li><strong>Right to suspension of processing</strong>: Request that we suspend processing of your personal information in certain circumstances.</li>
+<li><strong>Right to explanation</strong>: Request an explanation of automated decision-making processes that affect you.</li>
+</ul>
+
+<p><strong>Personal Information Manager (개인정보 관리책임자)</strong>:</p>
+<ul>
+<li>Name: Junsung Park</li>
+<li>Email: support@focusscore.app</li>
+</ul>
+
+<p>We process the minimum personal information necessary for the service. Camera-derived data (gaze direction, posture metrics) constitutes derived statistical data, not biometric information under PIPA, as it cannot be used to identify an individual. No biometric templates or faceprints are created.</p>
+
+<p>To exercise your PIPA rights, contact us at support@focusscore.app. We will respond within 10 days as required by law.</p>
+
+<p>---</p>
+
+<h2>10. Children's Privacy</h2>
+
+<p>FocusScore is not directed at children under the age of 13, and we do not knowingly collect personal information from children under 13. If we learn that we have inadvertently collected personal information from a child under 13, we will promptly delete that information. If you believe a child under 13 has provided us with personal information, please contact us at support@focusscore.app.</p>
+
+<p>For users aged 13-17, we recommend parental oversight when using the App. The camera-based focus analysis feature should be used with parental awareness and consent.</p>
+
+<p>---</p>
+
+<h2>11. Third-Party Services</h2>
+
+<p>The App integrates with the following third-party services, each governed by their own privacy policies:</p>
+
+<ul>
+<li><strong>Apple</strong>: In-app purchases, Sign in with Apple. See Apple Privacy Policy at apple.com/legal/privacy.</li>
+<li><strong>Google</strong>: Sign in with Google (optional). See Google Privacy Policy at policies.google.com/privacy.</li>
+</ul>
+
+<p>---</p>
+
+<h2>12. International Data Transfers</h2>
+
+<p>Your information may be stored and processed in the United States and other countries where our service providers operate. When we transfer personal data from the EEA, UK, or Republic of Korea to countries not recognized as providing an adequate level of data protection, we rely on appropriate safeguards such as Standard Contractual Clauses approved by the European Commission.</p>
+
+<p>---</p>
+
+<h2>13. Changes to This Privacy Policy</h2>
+
+<p>We may update this Privacy Policy from time to time. When we make material changes, we will notify you by updating the "Last Updated" date at the top of this policy and, where the changes are significant, by sending a notification via email or a prominent in-app notice at least 30 days before the changes take effect. Your continued use of the App after the effective date constitutes acceptance of the revised policy.</p>
+
+<p>---</p>
+
+<h2>14. Contact Us</h2>
+
+<p>If you have questions, concerns, or requests regarding this Privacy Policy, please contact us at:</p>
+
+<p><strong>FocusScore Support</strong></p>
+<p>Developer: Junsung Park / JunSoft</p>
+<p>Email: support@focusscore.app</p>
+
+<p>We aim to respond to all privacy-related inquiries within 30 days.</p>
+
+<p style="margin-top:40px;color:#888"><a href="./" style="color:#3B82F6">Back to Home</a></p>
+</body></html>
